@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Secrets & logs
+.env
+*.log
+*.png
+json_dumps/
+txt_dumps/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
